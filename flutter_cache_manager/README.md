@@ -1,3 +1,5 @@
+> **⚠️ IMPORTANT:** Forked from flutter_cache_manager v3.4.1 — this fork includes a patch to ensure HTTP 404 response streams are properly consumed to prevent resource/stream leaks.
+
 <b>BREAKING CHANGES IN V2</b>
 
 CacheManager v2 introduced some breaking changes when configuring a custom CacheManager. [See the bottom of this page
